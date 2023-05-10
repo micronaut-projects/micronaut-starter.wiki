@@ -7,3 +7,28 @@ It uses a [configuration file to define the url where a version of `starter-serv
 
 When you click the radio button of the release, the UI does a request against the URL to refresh its options (e.g. different JDKs). 
 
+
+`starter-server-netty` is deployed to Cloud Run in GCP. Whenever, we release a version of starter a new cloud run instance is created with the version number. 
+
+![Cloud Run version numbers]()
+
+
+When we do a release, we do two deployments 
+
+```
+gcloud beta run deploy micronaut-starter-latest 
+
+gcloud beta run deploy "micronaut-starter-$version"
+```
+
+Cloud Run allows for a custom domain to be mapped to a particular version. 
+
+We have the following mappings: 
+
+![Cloud Run Mapping](https://github.com/micronaut-projects/micronaut-starter/assets/864788/8d3cfe97-cbf5-4305-9d41-89e56db7f03d)
+
+When we a release a mayor version we should change the release workflow of the prior version to release to prev instead. 
+
+```
+gcloud beta run deploy micronaut-starter-prev
+```
