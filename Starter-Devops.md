@@ -31,3 +31,8 @@ When we a release a mayor version we should change the release workflow of the p
 ```
 gcloud beta run deploy micronaut-starter-prev
 ```
+
+## Manual Mapping
+
+![Manage Custom domains](https://github.com/micronaut-projects/micronaut-starter/assets/864788/651e6d25-b090-44d8-88ab-321595af0997)
+
