@@ -1,3 +1,9 @@
+## Architecture
+
+![Micronaut Launch Architecture](https://github.com/micronaut-projects/micronaut-starter/assets/864788/2a30056f-8a51-40e5-9893-30d539882705)
+
+
+## Devops
 The UI is built via [micronaut-starter-ui](https://github.com/micronaut-projects/micronaut-starter-ui). 
 
 It uses a [configuration file to define the url where a version of `starter-server-netty` is deployed](https://github.com/micronaut-projects/micronaut-starter-ui/blob/master/app/launch/public/mn-version-feed.json). 
