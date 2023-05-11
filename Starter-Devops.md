@@ -10,8 +10,7 @@ When you click the radio button of the release, the UI does a request against th
 
 `starter-server-netty` is deployed to Cloud Run in GCP. Whenever, we release a version of starter a new cloud run instance is created with the version number. 
 
-![Cloud Run version numbers]()
-
+<img width="470" alt="Cloud Run version numbers" src="https://github.com/micronaut-projects/micronaut-starter/assets/864788/17029405-21b2-4015-9ce7-5f5cd26d802e">
 
 When we do a release, we do two deployments 
 
