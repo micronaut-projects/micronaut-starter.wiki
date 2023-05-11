@@ -36,3 +36,9 @@ gcloud beta run deploy micronaut-starter-prev
 
 ![Manage Custom domains](https://github.com/micronaut-projects/micronaut-starter/assets/864788/651e6d25-b090-44d8-88ab-321595af0997)
 
+![mapping selection](https://github.com/micronaut-projects/micronaut-starter/assets/864788/43494527-af19-4a11-8d69-4a99a3d16f31)
+
+![Edit and Deploy new version](https://github.com/micronaut-projects/micronaut-starter/assets/864788/89c804c2-9900-4956-8b24-c3a4a250eb4c)
+
+![Select Container Image URL](https://github.com/micronaut-projects/micronaut-starter/assets/864788/fe526aaf-4a77-49f8-b988-42297cf4ea49)
+
