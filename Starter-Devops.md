@@ -21,9 +21,9 @@ When you click the radio button of the release, the UI does a request against th
 When we do a release, we do two deployments 
 
 ```
-gcloud beta run deploy micronaut-starter-latest 
+gcloud run deploy micronaut-starter-latest 
 
-gcloud beta run deploy "micronaut-starter-$version"
+gcloud run deploy "micronaut-starter-$version"
 ```
 
 Cloud Run allows for a custom domain to be mapped to a particular version. 
@@ -35,7 +35,7 @@ We have the following mappings:
 When we a release a mayor version we should change the release workflow of the prior version to release to prev instead. 
 
 ```
-gcloud beta run deploy micronaut-starter-prev
+gcloud run deploy micronaut-starter-prev
 ```
 
 ## Manual Mapping
