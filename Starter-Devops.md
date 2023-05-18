@@ -32,7 +32,7 @@ We have the following mappings:
 
 ![Cloud Run Mapping](https://github.com/micronaut-projects/micronaut-starter/assets/864788/8d3cfe97-cbf5-4305-9d41-89e56db7f03d)
 
-When we a release a mayor version we should change the release workflow of the prior version to release to prev instead. 
+When we a release a major version we should change the release workflow of the prior version to release to prev instead. 
 
 ```
 gcloud run deploy micronaut-starter-prev
